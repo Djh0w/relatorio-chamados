@@ -12,7 +12,7 @@ const STATUS = {
 
 // Regras
 function motivoInvalido(horas) {
-  // undefined vem primeiro: ele também não é número e receberia o motivo errado.
+  // undefined vem primeiro, senão cairia em "Horas não são um número".
   if (horas === undefined) return "Horas não informadas";
   if (!Number.isFinite(horas)) return "Horas não são um número";
   if (horas < 0) return "Horas negativas";
