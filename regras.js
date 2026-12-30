@@ -20,7 +20,7 @@ export function motivoInvalido(horas) {
 }
 
 //Classifica o chamado de acordo com as regras definidas
-function classificarChamado({ horasAberto }) {
+export function classificarChamado({ horasAberto }) {
   // Valida antes: sem isso, "abc" cairia em Normal sem nenhum erro.
   if (motivoInvalido(horasAberto) !== null) return STATUS.INVALIDO;
   if (horasAberto >= HORAS_CRITICO) return STATUS.CRITICO;

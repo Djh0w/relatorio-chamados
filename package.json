@@ -1,0 +1,21 @@
+{
+  "name": "aula04",
+  "version": "1.0.0",
+  "description": "Numa fila de suporte, um chamado antigo pode passar despercebido no meio dos novos.\r Este projeto classifica os chamados pelo tempo em aberto e mostra quais atender primeiro.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Djh0w/relatorio-chamados.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Djh0w/relatorio-chamados/issues"
+  },
+  "homepage": "https://github.com/Djh0w/relatorio-chamados#readme"
+}
