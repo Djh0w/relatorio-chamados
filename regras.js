@@ -30,7 +30,7 @@ export function classificarChamado({ horasAberto }) {
 
 // Formulários podem enviar números como texto ("50").
 // Texto vazio não é convertido, porque Number("") vira 0 e pareceria válido.
-function converterHoras(horas) {
+export function converterHoras(horas) {
   if (typeof horas === "string" && horas.trim() !== "") return Number(horas);
   return horas;
 }
